@@ -23,29 +23,9 @@ Sou um desenvolvedor apaixonado por criar coisas fofas, e (às vezes) eficientes
 
 ---
 
-## 📊 Macarona's GitHub
-
 <div align="center">
 
-
-
-</div>
-
----
-
-## Atividade
-
-<div align="center">
-
-
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MacaronaCode&theme=rose_pine"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MacaronaCode&theme=synthwave"/>
 
 </div>
 
