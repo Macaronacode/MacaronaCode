@@ -27,9 +27,7 @@ Sou um desenvolvedor apaixonado por criar coisas fofas, e (às vezes) eficientes
 
 <div align="center">
 
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=MacaronaCode&show_icons=true&theme=rose_pine&hide_border=true"/>
 
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MacaronaCode&layout=compact&theme=rose_pine&hide_border=true"/>
 
 </div>
 
@@ -39,7 +37,7 @@ Sou um desenvolvedor apaixonado por criar coisas fofas, e (às vezes) eficientes
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MacaronaCode&theme=rose_pine&hide_border=true"/>
+
 
 </div>
 
